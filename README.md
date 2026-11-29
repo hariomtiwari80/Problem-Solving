@@ -134,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1267-count-servers-that-communicate) |
+| [2076-process-restricted-friend-requests](https://github.com/hariomtiwari80/Problem-Solving/tree/master/2076-process-restricted-friend-requests) |
 ## Matrix
 |  |
 | ------- |
@@ -224,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0133-clone-graph](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0133-clone-graph) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [2076-process-restricted-friend-requests](https://github.com/hariomtiwari80/Problem-Solving/tree/master/2076-process-restricted-friend-requests) |
 ## Dynamic Programming
 |  |
 | ------- |
