@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0375-guess-number-higher-or-lower-ii](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0375-guess-number-higher-or-lower-ii) |
 | [0458-poor-pigs](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0458-poor-pigs) |
 | [0464-can-i-win](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0464-can-i-win) |
+| [1201-ugly-number-iii](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3360-stone-removal-game](https://github.com/hariomtiwari80/Problem-Solving/tree/master/3360-stone-removal-game) |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0173-binary-search-tree-iterator](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0173-binary-search-tree-iterator) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [1201-ugly-number-iii](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1201-ugly-number-iii) |
 ## Binary Tree
 |  |
 | ------- |
@@ -353,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/hariomtiwari80/Problem-Solving/tree/master/3411-maximum-subarray-with-equal-products) |
 ## DP on Trees
 |  |
@@ -379,9 +382,26 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0458-poor-pigs](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0458-poor-pigs) |
+| [1201-ugly-number-iii](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1201-ugly-number-iii) |
 ## Bitmask
 |  |
 | ------- |
 | [0464-can-i-win](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0464-can-i-win) |
 | [0473-matchsticks-to-square](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0473-matchsticks-to-square) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
