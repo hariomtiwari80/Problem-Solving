@@ -48,12 +48,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0071-simplify-path](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0071-simplify-path) |
+| [0143-reorder-list](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0173-binary-search-tree-iterator](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0173-binary-search-tree-iterator) |
 | [0224-basic-calculator](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0224-basic-calculator) |
 ## Recursion
 |  |
 | ------- |
+| [0143-reorder-list](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0143-reorder-list) |
 | [0224-basic-calculator](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0224-basic-calculator) |
 | [0233-number-of-digit-one](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0233-number-of-digit-one) |
 | [0241-different-ways-to-add-parentheses](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0241-different-ways-to-add-parentheses) |
@@ -110,11 +112,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0086-partition-list](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0086-partition-list) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0143-reorder-list](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0143-reorder-list) |
 ## Two Pointers
 |  |
 | ------- |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0086-partition-list) |
+| [0143-reorder-list](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0143-reorder-list) |
 | [0466-count-the-repetitions](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0466-count-the-repetitions) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/hariomtiwari80/Problem-Solving/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 ## Depth-First Search
