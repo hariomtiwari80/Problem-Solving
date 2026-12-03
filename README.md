@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0466-count-the-repetitions](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0466-count-the-repetitions) |
 | [0467-unique-substrings-in-wraparound-string](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0467-unique-substrings-in-wraparound-string) |
 | [0472-concatenated-words](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0472-concatenated-words) |
+| [0488-zuma-game](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0488-zuma-game) |
 | [1202-smallest-string-with-swaps](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/hariomtiwari80/Problem-Solving/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/hariomtiwari80/Problem-Solving/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0173-binary-search-tree-iterator](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0173-binary-search-tree-iterator) |
 | [0224-basic-calculator](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0224-basic-calculator) |
+| [0488-zuma-game](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0488-zuma-game) |
 ## Recursion
 |  |
 | ------- |
@@ -146,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0133-clone-graph) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0433-minimum-genetic-mutation](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0433-minimum-genetic-mutation) |
+| [0488-zuma-game](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0488-zuma-game) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0637-average-of-levels-in-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1202-smallest-string-with-swaps) |
@@ -279,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0467-unique-substrings-in-wraparound-string](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0467-unique-substrings-in-wraparound-string) |
 | [0472-concatenated-words](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0472-concatenated-words) |
 | [0473-matchsticks-to-square](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0473-matchsticks-to-square) |
+| [0488-zuma-game](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0488-zuma-game) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/hariomtiwari80/Problem-Solving/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/hariomtiwari80/Problem-Solving/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -359,6 +363,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0241-different-ways-to-add-parentheses](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0241-different-ways-to-add-parentheses) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0464-can-i-win](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0464-can-i-win) |
+| [0488-zuma-game](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0488-zuma-game) |
 ## Bracket Sequences
 |  |
 | ------- |
