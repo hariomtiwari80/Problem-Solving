@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0530-minimum-absolute-difference-in-bst](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0637-average-of-levels-in-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1267-count-servers-that-communicate) |
 ## Breadth-First Search
 |  |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0530-minimum-absolute-difference-in-bst](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0637-average-of-levels-in-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1267-count-servers-that-communicate) |
 ## Union-Find
 |  |
@@ -250,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0133-clone-graph](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0133-clone-graph) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/hariomtiwari80/Problem-Solving/tree/master/2076-process-restricted-friend-requests) |
 ## Dynamic Programming
 |  |
@@ -390,10 +393,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Combinatorics
 |  |
 | ------- |
