@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0473-matchsticks-to-square](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0473-matchsticks-to-square) |
 | [0486-predict-the-winner](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0486-predict-the-winner) |
 | [0502-ipo](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0502-ipo) |
+| [0526-beautiful-arrangement](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0526-beautiful-arrangement) |
 | [0542-01-matrix](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0542-01-matrix) |
 | [1202-smallest-string-with-swaps](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1267-count-servers-that-communicate) |
@@ -294,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0486-predict-the-winner) |
 | [0488-zuma-game](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0488-zuma-game) |
 | [0514-freedom-trail](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0514-freedom-trail) |
+| [0526-beautiful-arrangement](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0526-beautiful-arrangement) |
 | [0542-01-matrix](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0542-01-matrix) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/hariomtiwari80/Problem-Solving/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -329,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0201-bitwise-and-of-numbers-range](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0201-bitwise-and-of-numbers-range) |
 | [0464-can-i-win](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0464-can-i-win) |
 | [0473-matchsticks-to-square](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0473-matchsticks-to-square) |
+| [0526-beautiful-arrangement](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0526-beautiful-arrangement) |
 ## Sorting
 |  |
 | ------- |
@@ -349,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0140-word-break-ii](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0140-word-break-ii) |
 | [0212-word-search-ii](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0212-word-search-ii) |
 | [0473-matchsticks-to-square](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0473-matchsticks-to-square) |
+| [0526-beautiful-arrangement](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0526-beautiful-arrangement) |
 ## Sliding Window
 |  |
 | ------- |
@@ -428,6 +432,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0464-can-i-win](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0464-can-i-win) |
 | [0473-matchsticks-to-square](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0473-matchsticks-to-square) |
+| [0526-beautiful-arrangement](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0526-beautiful-arrangement) |
 ## Least Common Multiple
 |  |
 | ------- |
