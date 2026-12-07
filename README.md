@@ -308,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0542-01-matrix) |
 | [0546-remove-boxes](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0546-remove-boxes) |
 | [0552-student-attendance-record-ii](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0552-student-attendance-record-ii) |
+| [0629-k-inverse-pairs-array](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0629-k-inverse-pairs-array) |
 | [0639-decode-ways-ii](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0639-decode-ways-ii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/hariomtiwari80/Problem-Solving/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
