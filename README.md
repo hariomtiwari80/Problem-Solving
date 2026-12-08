@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0514-freedom-trail](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0514-freedom-trail) |
 | [0639-decode-ways-ii](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0639-decode-ways-ii) |
 | [0647-palindromic-substrings](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0647-palindromic-substrings) |
+| [0664-strange-printer](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0664-strange-printer) |
 | [1202-smallest-string-with-swaps](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1202-smallest-string-with-swaps) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/hariomtiwari80/Problem-Solving/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/hariomtiwari80/Problem-Solving/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -314,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0629-k-inverse-pairs-array](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0629-k-inverse-pairs-array) |
 | [0639-decode-ways-ii](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0639-decode-ways-ii) |
 | [0647-palindromic-substrings](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0647-palindromic-substrings) |
+| [0664-strange-printer](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0664-strange-printer) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/hariomtiwari80/Problem-Solving/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/hariomtiwari80/Problem-Solving/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
