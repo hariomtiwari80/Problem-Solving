@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0639-decode-ways-ii](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0639-decode-ways-ii) |
 | [0647-palindromic-substrings](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0647-palindromic-substrings) |
 | [0664-strange-printer](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0664-strange-printer) |
+| [0678-valid-parenthesis-string](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0678-valid-parenthesis-string) |
 | [1202-smallest-string-with-swaps](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1202-smallest-string-with-swaps) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/hariomtiwari80/Problem-Solving/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/hariomtiwari80/Problem-Solving/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0173-binary-search-tree-iterator](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0173-binary-search-tree-iterator) |
 | [0224-basic-calculator](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0224-basic-calculator) |
 | [0488-zuma-game](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0488-zuma-game) |
+| [0678-valid-parenthesis-string](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0678-valid-parenthesis-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/hariomtiwari80/Problem-Solving/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Recursion
 |  |
@@ -319,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0639-decode-ways-ii](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0639-decode-ways-ii) |
 | [0647-palindromic-substrings](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0647-palindromic-substrings) |
 | [0664-strange-printer](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0664-strange-printer) |
+| [0678-valid-parenthesis-string](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0678-valid-parenthesis-string) |
 | [0688-knight-probability-in-chessboard](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0688-knight-probability-in-chessboard) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/hariomtiwari80/Problem-Solving/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -343,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0502-ipo](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0502-ipo) |
+| [0678-valid-parenthesis-string](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0678-valid-parenthesis-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/hariomtiwari80/Problem-Solving/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/hariomtiwari80/Problem-Solving/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/hariomtiwari80/Problem-Solving/tree/master/3789-minimum-cost-to-acquire-required-items) |
@@ -411,6 +415,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0241-different-ways-to-add-parentheses](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0241-different-ways-to-add-parentheses) |
+| [0678-valid-parenthesis-string](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0678-valid-parenthesis-string) |
 ## Data Stream
 |  |
 | ------- |
