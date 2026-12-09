@@ -319,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0639-decode-ways-ii](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0639-decode-ways-ii) |
 | [0647-palindromic-substrings](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0647-palindromic-substrings) |
 | [0664-strange-printer](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0664-strange-printer) |
+| [0688-knight-probability-in-chessboard](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0688-knight-probability-in-chessboard) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/hariomtiwari80/Problem-Solving/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/hariomtiwari80/Problem-Solving/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
