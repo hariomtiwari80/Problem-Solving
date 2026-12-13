@@ -142,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0143-reorder-list](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0143-reorder-list) |
+| [0147-insertion-sort-list](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0147-insertion-sort-list) |
 ## Two Pointers
 |  |
 | ------- |
@@ -381,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0047-permutations-ii](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0047-permutations-ii) |
+| [0147-insertion-sort-list](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0147-insertion-sort-list) |
 | [0472-concatenated-words](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0472-concatenated-words) |
 | [0502-ipo](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0502-ipo) |
 | [1202-smallest-string-with-swaps](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1202-smallest-string-with-swaps) |
