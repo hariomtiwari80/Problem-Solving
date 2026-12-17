@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0224-basic-calculator](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0224-basic-calculator) |
 | [0233-number-of-digit-one](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0233-number-of-digit-one) |
 | [0241-different-ways-to-add-parentheses](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0241-different-ways-to-add-parentheses) |
+| [0263-ugly-number](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0264-ugly-number-ii) |
 | [0313-super-ugly-number](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0313-super-ugly-number) |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0375-guess-number-higher-or-lower-ii) |
