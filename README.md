@@ -144,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3364-minimum-positive-sum-subarray](https://github.com/hariomtiwari80/Problem-Solving/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/hariomtiwari80/Problem-Solving/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/hariomtiwari80/Problem-Solving/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/hariomtiwari80/Problem-Solving/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3693-climbing-stairs-ii](https://github.com/hariomtiwari80/Problem-Solving/tree/master/3693-climbing-stairs-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/hariomtiwari80/Problem-Solving/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/hariomtiwari80/Problem-Solving/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -336,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/hariomtiwari80/Problem-Solving/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/hariomtiwari80/Problem-Solving/tree/master/2097-valid-arrangement-of-pairs) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/hariomtiwari80/Problem-Solving/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -384,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/hariomtiwari80/Problem-Solving/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/hariomtiwari80/Problem-Solving/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/hariomtiwari80/Problem-Solving/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/hariomtiwari80/Problem-Solving/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3693-climbing-stairs-ii](https://github.com/hariomtiwari80/Problem-Solving/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/hariomtiwari80/Problem-Solving/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/hariomtiwari80/Problem-Solving/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -423,6 +426,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0526-beautiful-arrangement](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0526-beautiful-arrangement) |
 | [0672-bulb-switcher-ii](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0672-bulb-switcher-ii) |
 | [0691-stickers-to-spell-word](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0691-stickers-to-spell-word) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/hariomtiwari80/Problem-Solving/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Sorting
 |  |
 | ------- |
@@ -523,6 +527,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/hariomtiwari80/Problem-Solving/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -540,6 +545,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0473-matchsticks-to-square](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0473-matchsticks-to-square) |
 | [0526-beautiful-arrangement](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0526-beautiful-arrangement) |
 | [0691-stickers-to-spell-word](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0691-stickers-to-spell-word) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/hariomtiwari80/Problem-Solving/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Least Common Multiple
 |  |
 | ------- |
