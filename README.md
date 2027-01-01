@@ -273,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0099-recover-binary-search-tree](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0099-recover-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0173-binary-search-tree-iterator](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0173-binary-search-tree-iterator) |
+| [0278-first-bad-version](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0278-first-bad-version) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [1201-ugly-number-iii](https://github.com/hariomtiwari80/Problem-Solving/tree/master/1201-ugly-number-iii) |
 ## Binary Tree
@@ -632,4 +633,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/hariomtiwari80/Problem-Solving/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
